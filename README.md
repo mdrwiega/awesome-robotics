@@ -330,6 +330,10 @@ Check also the [robotics glossary of acronyms](./glossary.md).
 - [Rovina](http://www.rovina-project.eu/) (EU)
 - [Mars 2020](https://mars.nasa.gov/mars2020/) (NASA)
 
+### Resource directories
+
+- [Botstest](https://botstest.com/) - Robot model profiles, source-linked specifications, development resources, and learning roadmaps.
+
 ### Other lists
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
