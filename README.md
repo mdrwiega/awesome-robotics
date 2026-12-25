@@ -192,6 +192,7 @@ Check also the [robotics glossary of acronyms](./glossary.md).
 - [Ceres Solver](https://github.com/ceres-solver/ceres-solver) | Nonlinear optimization library
 - [g2o](https://github.com/RainerKuemmerle/g2o) | C++ framework for optimizing graph-based nonlinear error functions
 - [CasADi](https://github.com/casadi/casadi) | A tool for nonlinear optimization and algorithmic differentiation
+- [Q-NSAI Constraint Bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) | Zero-dependency Rust QUBO combinatorial optimizer and deterministic neuro-symbolic safety-envelope verifier with C-ABI FFI and ROS 2 wrapper
 
 #### Nearest Neighbor Search
 
