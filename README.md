@@ -140,6 +140,7 @@ Check also the [robotics glossary of acronyms](./glossary.md).
 ### Tools
 
 - [3D Rotation Converter](http://www.andre-gaschler.com/rotationconverter/)
+- [itwalks](https://github.com/abdumutalipabay0/itwalks) | Finds and tests walking gaits for small servo robots in MuJoCo
 
 ### Frameworks
 
