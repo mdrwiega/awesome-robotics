@@ -141,6 +141,7 @@ Check also the [robotics glossary of acronyms](./glossary.md).
 
 - [3D Rotation Converter](http://www.andre-gaschler.com/rotationconverter/)
 - [guma-unitree-devkit](https://github.com/guma-robots/guma-unitree-devkit) | Zero-dependency pip-installable Python CLI (`guma`) with 9 offline subcommands for CycloneDDS/RTPS XML preflight, CAN-FD frame decoding, semantic map geofences, and quadruped mission validation
+- [itwalks](https://github.com/abdumutalipabay0/itwalks) | Finds and tests walking gaits for small servo robots in MuJoCo
 
 ### Frameworks
 
